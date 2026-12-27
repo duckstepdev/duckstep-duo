@@ -1,6 +1,18 @@
 # DuckStep Duo
 
+[![Build DuckStep Duo APK](https://github.com/duckstepdev/duckstep-duo/actions/workflows/build.yml/badge.svg)](https://github.com/duckstepdev/duckstep-duo/actions/workflows/build.yml)
+[![Latest Release](https://img.shields.io/github/v/release/duckstepdev/duckstep-duo?label=Download%20APK&color=00d4ff)](https://github.com/duckstepdev/duckstep-duo/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-ec4899.svg)](LICENSE)
+
 **DuckStep Duo** is an open-source, 2-player local 4-panel dance-pad rhythm game for Android, designed with first-class dual-screen support (such as the Retroid Pocket Duo and HDMI TV-out) alongside an adaptive single-screen layout for phones, tablets, and handhelds.
+
+![DuckStep Duo 3D Nightclub Stage](docs/screenshots/home_stage.jpg)
+
+## Screenshots
+
+| Secondary Touch Control Deck | 3D Dancer Studio & Crowd Specials |
+| :---: | :---: |
+| ![Touch Control Deck](docs/screenshots/touch_deck.jpg) | ![3D Dancer Studio](docs/screenshots/dancer_studio.jpg) |
 
 ## Features
 
