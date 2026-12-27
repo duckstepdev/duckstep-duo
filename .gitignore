@@ -1,0 +1,28 @@
+# Build outputs & packaged APKs
+build/
+release/
+*.apk
+*.idsig
+*.aab
+
+# Local signing keys (NEVER commit signing keys!)
+*.keystore
+*.jks
+
+# Downloaded / test audio & media files
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.ogg.tmp
+*.webm
+*.mp4
+
+# IDE & OS clutter
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

@@ -1,0 +1,18 @@
+* text=auto
+
+*.sh text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.java text eol=lf
+*.xml text eol=lf
+*.md text eol=lf
+.gitignore text eol=lf
+LICENSE text eol=lf
+
+*.ps1 text eol=crlf
+
+*.ogg binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.apk binary
